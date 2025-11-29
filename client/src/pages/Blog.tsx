@@ -10,7 +10,7 @@ import type { BlogPreview } from "@shared/schema";
 
 export default function Blog() {
   const { data: blogs, isLoading } = useQuery<BlogPreview[]>({
-    queryKey: ["/api/blogs", { published: "true" }],
+    queryKey: ["/api/blogs?published=true"],
   });
 
   return (
