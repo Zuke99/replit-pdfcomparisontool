@@ -1,0 +1,97 @@
+You are generating a modern, responsive, SEO-friendly landing page and UI screens for a SaaS product called “PDFComparisonTool”.
+
+I will optionally provide a reference image for visual style inspiration — use it only for design direction, not literal copying.
+
+The UI must be clean, modern, minimal, and beginner-friendly to understand and extend.  
+Use Next.js 14 (App Router) + TailwindCSS.  
+Keep the folder structure simple and readable.
+
+Use this final approved landing page content:
+
+Headline:
+“Stop Manually Comparing PDF Specs. Upload. Compare. Decide.”
+
+Subtext:
+“A simple tool to compare PDF spec sheets, highlight differences, and export your results.”
+
+Primary CTA:
+“Compare PDFs Now”
+
+Secondary CTA:
+“See How It Works.”
+
+Product Name:
+PDFComparisonTool
+
+---
+
+Generate the following:
+
+1. **Landing Page**
+   - Hero section with headline, subtext, and primary/secondary CTAs
+   - Placeholder area for an example PDF comparison (use a clean mock component)
+   - 3-step “How It Works” section
+   - Features section (AI extraction, difference highlighting, comparison table export)
+   - Pricing preview section
+   - Footer with links + legal pages
+   - SEO-optimized semantic structure (H1/H2/H3, meta tags, accessible HTML)
+
+2. **Pricing Page**
+   - Free, Pro, Enterprise tiers
+   - Highlight Pro plan
+   - Monthly/Yearly toggle
+   - Simple, clean table layout
+
+3. **Dashboard (after login)**
+   - Sidebar navigation
+   - Upload PDF button at top
+   - Table or grid of past comparisons
+   - Modern SaaS layout (Vercel/Linear style)
+
+4. **Comparison Result Page**
+   - Two PDF preview boxes (left + right)
+   - AI-generated difference table
+   - “Download Comparison” button
+
+---
+
+**Technical Requirements:**
+- Next.js 14 App Router
+- TailwindCSS
+- Clean file structure:
+/app
+/components
+/lib
+/styles
+/public
+
+- Reusable components:
+  <Button />
+  <Card />
+  <Navbar />
+  <Footer />
+  <FeatureItem />
+  <PricingCard />
+  <Sidebar />
+
+- Code must be:
+  - Beginner-friendly
+  - Commented cleanly
+  - SEO-compliant
+  - Mobile-responsive
+  - Using simple, readable Tailwind classes
+  - Avoid unnecessarily long class chains or complex patterns
+
+---
+
+**Output:**
+✔ Full component code  
+✔ Page code (landing, pricing, dashboard, comparison result)  
+✔ Folder structure  
+✔ Metadata setup  
+✔ Clean and usable Next.js project layout  
+✔ Tailwind integrated  
+✔ Ready for deployment on Vercel
+
+Do not generate filler lorem ipsum.  
+Use real content based on the product PDFComparisonTool.
