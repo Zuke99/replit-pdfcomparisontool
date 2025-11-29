@@ -11,6 +11,7 @@ export function Navbar() {
   const navLinks = [
     { href: "/", label: "Home" },
     { href: "/pricing", label: "Pricing" },
+    { href: "/blog", label: "Blog" },
   ];
 
   const isActive = (path: string) => location === path;
